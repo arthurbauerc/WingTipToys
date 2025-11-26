@@ -1,0 +1,10 @@
+********** 26/11/2025 15:05:28 **********
+Exception Type: System.Exception
+Exception: O erro não foi tratado pelo código.
+Source: Error Page
+Stack Trace: 
+********** 26/11/2025 15:05:37 **********
+Exception Type: System.Web.HttpException
+Exception: Página não encontrada (Erro 404).
+Source: customErrors section - Web.config
+Stack Trace: 
